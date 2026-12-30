@@ -9,7 +9,7 @@ engineering.
 
 ### Technical Skills
 
-`C` `JavaScript` `ARM Assembly` `Git` `Linux` `Html`
+`C` `JavaScript` `ARM Assembly` `Git` `Linux` `HTML`
 
 ### Selected Projects
 
@@ -20,7 +20,7 @@ exploring personalised job recommendations.
 
 **[RECRIUM](https://github.com/nalabere/RECRIUM)**
 
-A fashion brand website prototype developed using Html and JavaScript.
+A fashion brand website prototype developed using HTML and JavaScript.
 
 ### Currently Exploring
 
