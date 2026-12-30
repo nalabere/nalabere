@@ -1,16 +1,29 @@
-## Hi there 👋
+![Nicole Alabere](banner.png)
 
-<!--
-**nalabere/nalabere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year **Computer Science with AI** student at the
+**University of Nottingham**, interested in the intersection
+of technology, business and entertainment.
 
-Here are some ideas to get you started:
+I'm particularly interested in cloud computing and solutions
+engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+`C` `JavaScript` `ARM Assembly` `Git` `Linux`
+
+### Selected Projects
+
+**[RealPath](https://github.com/nalabere/cf-ai-realpath)**
+
+An AI-powered career discovery prototype built using Cloudflare,
+exploring personalised job recommendations.
+
+**[RECRIUM](https://github.com/nalabere/RECRIUM)**
+
+A fashion brand website prototype developed using JavaScript.
+
+### Currently Exploring
+
+- Cloud infrastructure and architecture
+- AI-powered applications
+- Music technology and data analytics
